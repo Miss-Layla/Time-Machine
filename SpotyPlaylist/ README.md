@@ -101,4 +101,5 @@ This project is licensed under the [MIT License](./LICENSE) – see the LICENSE 
 
 ## 12. Contact
 Jayla Mia
-GitHub • LinkedIn • Email: jayla.mia@example.com
+
+GitHub • LinkedIn: https://www.linkedin.com/in/layla-lea-a12095378/ • Email: layla_lea@pm.me
